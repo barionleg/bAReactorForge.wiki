@@ -1,1 +1,1 @@
-[WikI](https://github.com/ThingEngineer/ReactorForge.wiki)
+[WikI](https://github.com/ThingEngineer/ReactorForge/wiki)
