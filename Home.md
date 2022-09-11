@@ -1,5 +1,7 @@
 [WikI](https://github.com/ThingEngineer/ReactorForge/wiki)
 
+.... მარტო ვმუშაობ იმის მაგივრად казённая & $неказённая ngo = ПеДо 26_ви აქინე 33_ши, ვო©დაცამეტებში ჩამევიდნენ სიმბოლურად პერ აისის ... П₽еДиАт₽uЯ Pediatry gine©ology & Дент_B.и.ст°©k, ბოდიში მომითხოვნია наuка импортированная мойми roots, ვგონებ ღუტს! თუმცაღა ...   
+
 [Documentation](https://github.com/ThingEngineer/ReactorForge/wiki#documentation)
 [Models](https://github.com/ThingEngineer/ReactorForge/wiki#models)
 [Components](https://github.com/ThingEngineer/ReactorForge/wiki#components)
