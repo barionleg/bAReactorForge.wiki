@@ -4,22 +4,24 @@
 
 Welcome to the ReactorForge wiki! For project status and information about hardware availability visit [geo.rf.gd](http://geo.rf.gd).
 
+.... მარტო ვმუშაობ იმის მაგივრად казённая & $неказённая ngo = ПеДо 26_ви აქინე 33_ши, ვო©დაცამეტებში ჩამევიდნენ სიმბოლურად პერ აისის ... П₽еДиАт₽uЯ Pediatry gine©ology & Дент_B.и.ст°©k, ბოდიში მომითხოვნია наuка импортированная мойми roots, ვგონებ ღუტს! თუმცაღა ...
+
 ## Documentation
 
 ### Models
-* [CriticalMass (_Active_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-CriticalMass)
-* [HalfLife (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-HalfLife)
-* [MeltDown (_Future_)](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-MeltDown)
+* [CriticalMass (_Active_)](https://github.com/barionleg/bAReactorForge/wiki/ReactorForge-CriticalMass)
+* [HalfLife (_Future_)](https://github.com/barionleg/bAReactorForgewiki/ReactorForge-HalfLife)
+* [MeltDown (_Future_)](https://github.com/barionleg/bAReactorForgewiki/ReactorForge-MeltDown)
 
 ### Components
-* [Core](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Core)
-* [Hybrid Driver](https://github.com/joshcam/ReactorForge/wiki/ReactorForge-Hybrid-Driver)
+* [Core](https://github.com/barionleg/bAReactorForgewiki/ReactorForge-Core)
+* [Hybrid Driver](https://github.com/barionleg/bAReactorForge/wiki/ReactorForge-Hybrid-Driver)
 
 ### Advanced Tools
 
-* [ReactorGraph](https://github.com/joshcam/ReactorForge/wiki/ReactorGraph)
+* [ReactorGraph](https://github.com/barionleg/bAReactorForge/wiki/ReactorGraph)
 
 ### Developer Notes
 
-* [Design Goals](https://github.com/joshcam/ReactorForge/wiki/Design-Goals)
-* [Technical FAQs](https://github.com/joshcam/ReactorForge/wiki/FAQ)
+* [Design Goals](https://github.com/barionleg/bAReactorForge/wiki/Design-Goals)
+* [Technical FAQs](https://github.com/barionleg/bAReactorForge/wiki/FAQ)
