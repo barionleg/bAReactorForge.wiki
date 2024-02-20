@@ -1,6 +1,6 @@
 ## RF-HD2 Hybrid Driver
 
-The [RF-HD2 Hybrid Driver](https://github.com/joshcam/ReactorForge/tree/master/hardware/Hybrid%20Driver) is a dual IGBT module gate driver based on the Powerex VLA504-01/VLA503-01 hybrid IC for driving n-channel IGBT modules rated up to 400A. This driver is an ideal choice for high power inverter applications such as that in the ReactorForge induction heater. It can drive high current IGBT modules and features short circuit protection via built-in desaturation detectors, keeping the system safe during harsh operation.
+The [RF-HD2 Hybrid Driver](https://github.com/barionleg/bAReactorForge/tree/master/hardware/Hybrid%20Driver) is a dual IGBT module gate driver based on the Powerex VLA504-01/VLA503-01 hybrid IC for driving n-channel IGBT modules rated up to 400A. This driver is an ideal choice for high power inverter applications such as that in the ReactorForge induction heater. It can drive high current IGBT modules and features short circuit protection via built-in desaturation detectors, keeping the system safe during harsh operation.
 
 For performance characteristics see the datasheets below:
 * Powerex VLA504-01 Hybrid IC Gate Driver [Datasheet](http://www.pwrx.com/pwrx/docs/vla504_01.pdf)
@@ -16,13 +16,13 @@ Follow these [ReactorForge shop](https://reactorforge.com/store/) links to view 
 ![Hybrid Driver Connections](https://raw.githubusercontent.com/barionleg/BAReactorForge/master/doc/images/hybrid_driver/hybrid_driver_connections.png)
 
 **Bare Prototype Boards**
-![Bare Prototype Boards](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/bare_boards.jpeg)
+![Bare Prototype Boards](https://raw.githubusercontent.com/barionleg/bAReactorForge/master/doc/images/hybrid_driver/bare_boards.jpeg)
 
 **Hybrid Driver Mounted on an IGBT**
-![Hybrid Driver Mounted on and IGBT](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/mounted_on_igbt.jpg)
+![Hybrid Driver Mounted on and IGBT](https://raw.githubusercontent.com/barionleg/bAReactorForge/master/doc/images/hybrid_driver/mounted_on_igbt.jpg)
 
 **Hybrid Driver Mounted on an Inverter Assembly** - Filter cap for testing purposes only.
-![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
+![Hybrid Driver Mounted on an Inverter Assembly](https://raw.githubusercontent.com/barionleg/bAReactorForge/master/doc/images/hybrid_driver/on_inverter_assembly.jpg)
 
 **Inverter Test Platform**
-![Test Setup](https://raw.githubusercontent.com/joshcam/ReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
+![Test Setup](https://raw.githubusercontent.com/barionleg/bAReactorForge/master/doc/images/hybrid_driver/test_setup.jpg)
