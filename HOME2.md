@@ -1,6 +1,6 @@
 ![ReactorForge - They catalyst for creation](https://raw.github.com/barionleg/bAReactorForge/master/doc/images/RF_logo_2_transparent.png)
 
-Welcome to the ReactorForge wiki! For project status and information about hardware availability visit [ReactorForge.com](http://reactorforge.com).
+Welcome to the ReactorForge wiki! For project status and information about hardware availability visit [geo.rf.gd](http://geo.rf.gd).
 
 ## Documentation
 
