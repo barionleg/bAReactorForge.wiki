@@ -25,3 +25,5 @@ Welcome to the ReactorForge wiki! For project status and information about hardw
 
 * [Design Goals](https://github.com/barionleg/bAReactorForge/wiki/Design-Goals)
 * [Technical FAQs](https://github.com/barionleg/bAReactorForge/wiki/FAQ)
+
+mტიki: https://github.com/ibanknatoPrad/bAReactorForge
