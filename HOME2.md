@@ -1,5 +1,8 @@
 ![ReactorForge - They catalyst for creation](https://raw.github.com/barionleg/bAReactorForge/master/doc/images/RF_logo_2_transparent.png)
 
+![Mitt FAZER®3](https://raw.githubusercontent.com/barionleg/bAReactorForge/master/doc/images/icaleo_MATRIxy.png)
+
+
 Welcome to the ReactorForge wiki! For project status and information about hardware availability visit [geo.rf.gd](http://geo.rf.gd).
 
 ## Documentation
